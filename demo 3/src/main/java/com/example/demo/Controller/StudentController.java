@@ -2,6 +2,7 @@ package com.example.demo.Controller;
 
 import java.util.List;
 
+// this is studentcontroller class which is used to manage student data
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.CrossOrigin;

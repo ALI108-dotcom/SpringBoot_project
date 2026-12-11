@@ -2,6 +2,8 @@ package com.example.demo.Controller;
 
 import java.util.Map;
 
+// this is authcontroller class which is used to register and login the user
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
